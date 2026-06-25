@@ -1,10 +1,10 @@
 import os, shutil
 
 def static_to_public():
-    if os.path.exists("public"):
-        shutil.rmtree("public")
+    if os.path.exists("docs"):
+        shutil.rmtree("docs")
 
-    os.mkdir("public")
+    os.mkdir("docs")
     
     def copy_data(path, dest_path):
         current_path = path
@@ -20,4 +20,4 @@ def static_to_public():
 
         return path, dest_path
     
-    copy_data("static", "public")
+    copy_data("static", "docs")
